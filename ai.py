@@ -48,6 +48,15 @@ def check_draw(board):
     return all(cell != " " for cell in board)
 
 
+def winning_line(board, player):
+    """Return the winning combo of indices for `player`, or None if there isn't one."""
+    for combo in WIN_COMBINATIONS:
+        a, b, c = combo
+        if board[a] == board[b] == board[c] == player:
+            return combo
+    return None
+
+
 def ai_move(board, infer, mistake_chance=0.2):
     """Pick the AI's move.
 

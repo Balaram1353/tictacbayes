@@ -1,4 +1,4 @@
-# Tic-Tac-Toe vs Bayesian AI
+# TicTacBayes
 
 A playable tic-tac-toe web app where the opponent is driven by a discrete
 Bayesian network trained on the [UCI tic-tac-toe endgame dataset](https://archive.ics.uci.edu/dataset/101/tic+tac+toe+endgame).
